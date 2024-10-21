@@ -25,13 +25,11 @@ The current state of the area of research is **the smells and scents** in the do
 
 ***
 
-
 ### Context exercises
 
 <div align="right">
 
 #### Portable Scent Therapist (PST)
-
 ##### Context
 I am creating a soft robot which is based on the smell, scent and perfume. The point is to use a soft robot which is portable, the user can chose where to use it, in their own confort zone. The robot can scan your emotions and vitals to understand how you are feeling and will propose you scents and perfumes linked to memories or emotions stored in a "scent library" which is filled by the user.
 
@@ -76,7 +74,9 @@ For a soft robot like the PST, here are some prototypes and form ideas, taking i
 These ideas use soft robotics and animal-like forms to emphasize the therapeutic, calming nature of scent-based emotional support.
 
 <div align="right">
-What about plant based soft robots ?
+
+##### What about plant based soft robots ?
+
 </div>
 
 Plant-based soft robots are an excellent direction for the **Portable Scent Therapist (PST)** because plants are closely associated with natural aromas, calmness, and growth. Here are some plant-inspired prototypes and form ideas that could be integrated into the PST:
@@ -96,7 +96,9 @@ Plant-based soft robots are an excellent direction for the **Portable Scent Ther
 These plant-based soft robots emphasize the organic, calming aesthetics of plants, offering a soothing interaction through both touch and scent. The flexibility and natural growth patterns of plants align well with the emotional, sensory goals of your PST project.
 
 <div align="right">
-Since it is linked to the smell, what animals, plants or simply living being could be used to represent PST ?
+
+##### Since it is linked to the smell, what animals, plants or simply living being could be used to represent PST ?
+
 </div>
 
 Since the **Portable Scent Therapist (PST)** is centered on smell, it’s ideal to draw inspiration from animals, plants, and living beings that have a strong connection to scent or play a role in aromatic environments. These forms would align with the sensory and emotional qualities of the PST. Here are some potential representations:
