@@ -28,7 +28,9 @@ The current state of the area of research is **the smells and scents** in the do
 
 ### Context exercises
 
-<p style="text-align:right">#### Portable Scent Therapist (PST)
+<p style="text-align:right">
+
+#### Portable Scent Therapist (PST)
 
 ##### Context
 I am creating a soft robot which is based on the smell, scent and perfume. The point is to use a soft robot which is portable, the user can chose where to use it, in their own confort zone. The robot can scan your emotions and vitals to understand how you are feeling and will propose you scents and perfumes linked to memories or emotions stored in a "scent library" which is filled by the user.
@@ -40,7 +42,9 @@ Here, in as few words as possible, you will describe what you mean by the contex
 Define for me the keywords for this context.
 
 ##### Explore
-Furthermore, give me prototypes and ideas linked to the context, it is a soft robot so use animals and such to describe its form.</p>
+Furthermore, give me prototypes and ideas linked to the context, it is a soft robot so use animals and such to describe its form.
+
+</p>
 
 
 ##### ChatGPT Result
