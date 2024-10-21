@@ -28,7 +28,7 @@ The current state of the area of research is **the smells and scents** in the do
 
 ### Context exercises
 
-<p align="right">
+<div align="right">
 #### Portable Scent Therapist (PST)
 
 ##### Context
@@ -42,7 +42,7 @@ Define for me the keywords for this context.
 
 ##### Explore
 Furthermore, give me prototypes and ideas linked to the context, it is a soft robot so use animals and such to describe its form.
-</p>
+</div>
 
 
 
