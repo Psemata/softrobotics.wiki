@@ -29,6 +29,7 @@ The current state of the area of research is **the smells and scents** in the do
 ### Context exercises
 
 <div align="right">
+
 #### Portable Scent Therapist (PST)
 
 ##### Context
