@@ -43,15 +43,14 @@ Define for me the keywords for this context.
 
 ##### Explore
 Furthermore, give me prototypes and ideas linked to the context, it is a soft robot so use animals and such to describe its form.
+
 </div>
 
-
-
-##### ChatGPT Result
-###### Definition
+#### ChatGPT Result
+##### Definition
 The **Portable Scent Therapist (PST)** is a soft, portable robot that interacts with the user's emotions and vitals to offer personalized scent therapy. The robot recommends scents from a user-curated "scent library," with each fragrance linked to specific emotions or memories. Its goal is to create a comforting, therapeutic experience tailored to the user's emotional state.
 
-###### Keywords
+##### Keywords
 - Soft robot
 - Scent therapy
 - Emotions and vitals scanning
@@ -61,7 +60,7 @@ The **Portable Scent Therapist (PST)** is a soft, portable robot that interacts 
 - Wearable technology
 - Biometric feedback
 
-###### Explore: Prototypes & Ideas
+##### Explore: Prototypes & Ideas
 For a soft robot like the PST, here are some prototypes and form ideas, taking inspiration from animals and organic forms to enhance the soothing, approachable nature of the device:
 
 1. **Butterfly-Inspired Robot**: Shaped like a butterfly that softly lands on the user’s shoulder or wrist. Its flexible, wing-like structure could expand gently to release scents, symbolizing lightness and calm.
