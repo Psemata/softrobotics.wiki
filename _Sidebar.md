@@ -1,2 +1,2 @@
-- [Home](https://github.com/Psemata/softrobotics/wiki)
+- **[Home](https://github.com/Psemata/softrobotics/wiki)**
 - [Process](https://github.com/Psemata/softrobotics/wiki/Process)
