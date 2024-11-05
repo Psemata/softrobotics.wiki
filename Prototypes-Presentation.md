@@ -30,40 +30,78 @@ Here is a list of the various prototypes made to test the concepts.
 
 ### Atmospheria
 
+#### Storyboard
+![Storyboard Atmospheria](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/atmospheria-storyboard.jpg)
+
 #### Drawings
 ![Atmospheria](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Atmospheria.jpg)
 
+#### Paper Prototype
+
 ### Childhood Alchemist
+
+#### Storyboard
+![Childhood Alchemist Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/childhoodalchemist-storyboard.jpg)
 
 #### Drawings
 ![Childhood Alchemist](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Childhood%20Alchemist.jpg)
 
+#### Paper prototype
+
 ### Dream Scent
+
+#### Storyboard
+![Dream Scent Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/dreamscent-storyboard.jpg)
 
 #### Drawings
 ![Dream Scent](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/DreamScent.jpg)
 
+#### Paper prototype
+
 ### Olbrush
+
+#### Storyboard
+![Olbrush Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/olbrush-storyboard.jpg)
 
 #### Drawings
 ![Olbrush](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Olbrush.jpg)
 
+#### Paper prototype
+
 ### Private Olfactive Journal
+
+#### Storyboard
+![POJ Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/poj-storyboard.jpg)
 
 #### Drawings
 ![POJ](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/POJ.jpg)
 
+#### Paper prototype
+
 ### PST
+
+#### Storyboard
+![PST Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/pst-storyboard.jpg)
 
 #### Drawings
 ![PST](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/PST.jpg)
 
+#### Paper prototype
+
 ### The Artisan of Olfactory Silence
+
+#### Storyboard
 
 #### Drawings
 ![The Artisan of Olfactory Silence](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/The%20Artisan%20of%20Olfactory%20Silence.jpg)
 
+#### Paper prototype
+
 ### The Guardian of Childhood Epics
+
+#### Storyboard
 
 #### Drawings
 ![The Guardian of Childhood Epics](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/The%20Guardian%20of%20Childhood%20Epics.jpg)
+
+#### Paper prototype
