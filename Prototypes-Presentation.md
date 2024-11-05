@@ -24,7 +24,7 @@ The core idea of Olfactive Remembrance is inspired by the concept of the "Madele
 Here is a list of the various prototypes made to test the concepts.
 
 ### Archivist
-The Archivist is a soft robot dedicated to tracking the scent evolution of distinctive objects inside your home, like old books or wooden items. Once the Archivist is switched on and set up, it moves around the house and records and analyzes the scent of the selected objects over time, creating a digital diary of olfactory changes. By monitoring these cherished items, it alerts you if there’s a significant shift from their original scent, preserving their sensory history.
+The Archivist is a soft robot dedicated to tracking the scent evolution of distinctive objects inside your home, like old books or wooden items. Once the Archivist is switched on and set up, it moves around the house and records and analyzes the scent of the selected objects over time, creating a digital diary of olfactory changes. By monitoring these cherished items, it alerts you if there’s a significant shift from their original scent, preserving their sensory history. This digital diary is displayed on its back or in its app. By selecting the scent, the archivist can emit it for you to smell
 
 #### Drawings
 ![Archivist](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Archivist.jpg)
