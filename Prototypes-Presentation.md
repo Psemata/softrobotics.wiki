@@ -1,6 +1,6 @@
 # Soft Robotics - Prototypes Presentation
 ## Olfactive remembrance
-Olfactive Remembrance is an innovative soft robotics project centered around scent and memory: by using fragrances to evoke cherished remembrances and elicit emotions, the project creates a powerful, sensory experience that connects users to moments that hold personal significance.
+Olfactive Remembrance is an innovative soft robotics project centered around scent and memory : by using fragrances to evoke cherished remembrances and elicit emotions, the project creates a powerful, sensory experience that connects users to moments that hold personal significance.
 
 ### Key words
 - Smell
