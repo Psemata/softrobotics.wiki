@@ -75,7 +75,7 @@ Olbrush is a scent-sensing soft robot portable paintbrush that dynamically adjus
 #### Drawings
 ![Olbrush](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Olbrush.jpg)
 
-#### Paper prototype
+#### Paper prototype
 
 ### Private Olfactive Journal
 The Private Olfactive Journal is a soft, robotic diary that captures and recreates scents from your daily experiences and memories. Its “pages” can be organized into chapters, each representing distinct periods in your life, allowing you to revisit moments through the power of scent and immerse yourself in the atmosphere of past experiences.
