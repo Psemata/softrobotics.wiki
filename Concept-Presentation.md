@@ -31,20 +31,16 @@ Paper prototype           | Storyboard
 ### The Artisan of Olfactive Silence
 The Artisan of Olfactive Silence is a soft robot that senses fading scents left by residents, capturing the stillness with calming light patterns. It creates a tranquil, meditative atmosphere, like art inspired by absence.
 
-#### Paper prototype
-![The Artisan of Olfactive Silence](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/theartisanofolfactorysilence-paperprototype.jpg)
-
-#### Storyboard
-![The Artisan of Olfactive Silence - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/theartisanofolfactorysilence-storyboard.jpg)
+Paper prototype           | Storyboard
+:-------------------------:|:-------------------------:
+![The Artisan of Olfactive Silence](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/theartisanofolfactorysilence-paperprototype.jpg)  |  ![The Artisan of Olfactive Silence - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/theartisanofolfactorysilence-storyboard.jpg)
 
 ### Dream Scent
 Dream Scent is a soft, cushion-like robot that releases comforting childhood aromas to help you relax before sleep. Choose an emotion, and it surrounds you with scents that gently guide you into restful dreams—perfect for those who struggle to fall asleep.
 
-#### Paper prototype
-![Dream Scent](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/dreamscent-paperprototype.jpg)
-
-#### Storyboard
-![Dream Scent - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/dreamscent-storyboard.jpg)
+Paper prototype           | Storyboard
+:-------------------------:|:-------------------------:
+![Dream Scent](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/dreamscent-paperprototype.jpg) | ![Dream Scent - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/dreamscent-storyboard.jpg)
 
 ## Next Steps
 ???
