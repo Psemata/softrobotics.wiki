@@ -10,7 +10,7 @@ Olfactive Sense           | Tardis
 ![Nose](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-4.png)  |  ![TARDIS](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/tardis.png)
 
 ## Research Question
-How can olfactory experiences be reconstructed and manipulated to evoke emotional memories and create immersive, personalized atmospheres ?
+_How can olfactory experiences be reconstructed and manipulated to evoke emotional memories and create immersive, personalized atmospheres ?_
 
 ## Research
 At first my intuition and research area was the kitchen and the cooking process ; I studied it by questioning it and by creating lists of what I saw, felt and heard in the room.
@@ -75,4 +75,8 @@ Paper prototype           | Storyboard
 ![Dream Scent](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/dreamscent-paperprototype.jpg) | ![Dream Scent - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/dreamscent-storyboard.jpg)
 
 ## Next Steps
-???
+My next steps would be to elaborate further my prototypes and define them from top to bottom :
+- Define precise scenarios
+- The storytelling around them
+- The features : input and output
+- Their design
