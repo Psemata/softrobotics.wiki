@@ -66,12 +66,12 @@ Paper prototype           | Storyboard
 :-------------------------:|:-------------------------:
 ![The Artisan of Olfactive Silence](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/theartisanofolfactorysilence-paperprototype.jpg)  |  ![The Artisan of Olfactive Silence - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/theartisanofolfactorysilence-storyboard.jpg)
 
-### Dream Scent
-Dream Scent is a soft, cushion-like robot that releases comforting childhood aromas to help you relax before sleep. Choose an emotion, and it surrounds you with scents that gently guide you into restful dreams—perfect for those who struggle to fall asleep.
+### Archivist
+The Archivist is a soft robot that tracks and records scent changes in cherished objects, like old books or wooden items, creating a digital olfactory diary. It alerts you to significant scent shifts and can emit selected scents for you to smell, with updates displayed on its back or app.
 
 Paper prototype           | Storyboard
 :-------------------------:|:-------------------------:
-![Dream Scent](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/dreamscent-paperprototype.jpg) | ![Dream Scent - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/dreamscent-storyboard.jpg)
+![Archivist](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/archivist-paperprototype.jpg) | ![Archivist - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/archivist-storyboard.jpg)
 
 ## Next Steps
 My next steps would be to elaborate further my prototypes and define them from top to bottom :
