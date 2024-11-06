@@ -37,12 +37,15 @@ Finally, I listed all the keywords, feelings and details that came to mind when 
 
 ![Scent - Incompleteness](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-06/smell-incompleteness.png)
 
-There I had my "Eureka" ; The idea I liked so much was about the link between smells and emotions/memories : "La Madeleine de Proust"
+**There I had my "Eureka" ; The idea I liked so much was about the link between smells and emotions/memories : "La Madeleine de Proust"**
 
 From this point on I mainly tried to develop the concepts I liked by chatting with ChatGPT, doodling stuff and elaborate ideas.
 
+![Archivist](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Archivist.jpg)
 
+![Olbrush](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/Olbrush.jpg)
 
+![PST](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-25/PST.jpg)
 
 ## Insights
 - Smells are like a time travel machine ; scents have the unique power to evoke vivid memories and stir deep emotions, bridging past and present experiences.
