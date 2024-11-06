@@ -29,8 +29,9 @@ _"Substances that smell give off tiny molecules. Inhaling moves these molecules 
 
 Olfactive Sense           | Animals | Smells
 :-------------------------:|:-------------------------:|:-------------------------:
- |  |
-
+![Oflactive Sense 1](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/anatomy-2.png) | ![Animal 1](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/animal-3.png) | ![Scent 1](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/scent-8.png)
+![Olfactive Sense 2](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-2.png) | ![Animal 2](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/animal-4.png) | ![Scent 2](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/scent-10.png)
+![Olfactive Sense 3](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/scent-12.png) | ![Animal 3](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/animal-1.png) | ![Scent 3](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/air-flow-2.png)
 
 Finally, I listed all the keywords, feelings and details that came to mind when I thought about scents.
 
