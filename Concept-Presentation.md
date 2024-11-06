@@ -1,15 +1,16 @@
-# Your Name Here
+# Bruno Alexandre Da Cruz Costa
 - Soft Robots
 - Master Media Design + O2R
 
 ## Area of intervention
-One sentence to describe what you are focusing on, inside the domestic space. For example: "Avoidance strategies in a shared collective living space".
+My area of focus revolves around the intricate interplay between scent and memory: harnessing fragrances to evoke cherished memories, awaken deep emotions, and craft immersive sensory experiences that connect individuals to personally significant moments.
 
-+ Key visual (from your field research)
-+ Optional second visual
+![Nose](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-4.png)
+
+![TARDIS](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/tardis.png)
 
 ## Research Question
-One or two setences, describing questions that your project evokes. For example: "What new relationships can we have with traditional altars?"
+How can olfactory experiences be reconstructed and manipulated to evoke emotional memories and create immersive, personalized atmospheres ?
 
 ## Research
 Describe in a short paragraph (~1000 chars) the research that you have conducted around your core questions. Mentions your research methods: interviews, observations, questionnaires, et cætera. Illustrate each method with corresponding data, photo, sketches, audio, movies, etc. You can put a lot of elements here, but please curate the most illustrative materials.
