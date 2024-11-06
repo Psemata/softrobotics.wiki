@@ -5,7 +5,7 @@
 ## Area of intervention
 My area of focus revolves around the intricate interplay between scent and memory: harnessing fragrances to evoke cherished memories, awaken deep emotions, and craft immersive sensory experiences that connect individuals to personally significant moments.
 
-Nose           | Tardis
+Olfactive Sense           | Tardis
 :-------------------------:|:-------------------------:
 ![Nose](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-4.png)  |  ![TARDIS](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/tardis.png)
 
@@ -13,7 +13,7 @@ Nose           | Tardis
 How can olfactory experiences be reconstructed and manipulated to evoke emotional memories and create immersive, personalized atmospheres ?
 
 ## Research
-Describe in a short paragraph (~1000 chars) the research that you have conducted around your core questions. Mentions your research methods: interviews, observations, questionnaires, et cætera. Illustrate each method with corresponding data, photo, sketches, audio, movies, etc. You can put a lot of elements here, but please curate the most illustrative materials.
+At first my intuition and research area was the kitchen and the cooking process ; I studied it by questioning it and by creating lists of what I saw, felt and heard in the room.
 
 ## Insights
 One, two, or three (max) insights from your research. Each insight described in one sentence. Example: "Pets can play the role of catalyst for resolving conflict in a couple".
