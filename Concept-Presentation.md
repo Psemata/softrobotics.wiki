@@ -5,9 +5,9 @@
 ## Area of intervention
 My area of focus revolves around the intricate interplay between scent and memory: harnessing fragrances to evoke cherished memories, awaken deep emotions, and craft immersive sensory experiences that connect individuals to personally significant moments.
 
-Olfactive Sense           | Tardis
+Olfactive Sense           | Traveling Scents
 :-------------------------:|:-------------------------:
-![Nose](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-4.png)  |  ![TARDIS](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/tardis.png)
+![Nose](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-4.png)  |  ![Spices](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-16/cooking-13.jpg)
 
 ## Research Question
 _How can olfactory experiences be reconstructed and manipulated to evoke emotional memories and create immersive, personalized atmospheres ?_
