@@ -48,7 +48,7 @@ Atmospheria is a collection of soft robotic entities around the house that gener
 ![Atmospheria paper prototype](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/atmospheria-paperprototype.jpg)
 
 ### Childhood Alchemist
-Childhood Alchemist is a soft portable robot that lets you explore a library of scents, encouraging you to mix and experiment until you rediscover a fragrance from your childhood. When you create a scent, you can save it, and the Alchemist will generate a unique story around it, weaving memories and aromas into a personalized narrative.
+Childhood Alchemist is a soft portable robot that lets you explore a library of scents, encouraging you to mix and experiment until you rediscover a fragrance from your childhood. When you create a scent, you can save it, and the Alchemist will be able to reuse it in other mixes.
 
 #### Storyboard
 ![Childhood Alchemist Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/childhoodalchemist-storyboard.jpg)
