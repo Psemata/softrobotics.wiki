@@ -76,6 +76,6 @@ Paper prototype           | Storyboard
 ## Next Steps
 My next steps would be to elaborate further my prototypes and define them from top to bottom :
 - Define precise scenarios
-- The storytelling around them
-- The input and output
-- Their design
+- Elaborate the storytelling around them
+- Precise the input and output
+- Develop their design
