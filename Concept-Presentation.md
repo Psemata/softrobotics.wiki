@@ -10,10 +10,9 @@ Olfactive Sense           | Traveling Scents
 ![Nose](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-18/nose-4.png)  |  ![Spices](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-16/cooking-13.jpg)
 
 ## Research Question
-_How can olfactory experiences be reconstructed and manipulated to evoke emotional memories and create immersive, personalized atmospheres ?_
+_How can olfactory experiences be crafted to evoke emotional memories and create rich, personalized atmospheres ?_
 
 ## Research
-At first my intuition and research area was the kitchen and the cooking process ; I studied it by questioning it and by creating lists of what I saw, felt and heard in the room.
 
 The idea that struck me the most was the area of scents so the first thing I did was to ask a lot of questions to smell and air.
 
@@ -78,5 +77,5 @@ Paper prototype           | Storyboard
 My next steps would be to elaborate further my prototypes and define them from top to bottom :
 - Define precise scenarios
 - The storytelling around them
-- The features : input and output
+- The input and output
 - Their design
