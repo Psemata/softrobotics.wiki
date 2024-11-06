@@ -24,11 +24,9 @@ At first my intuition and research area was the kitchen and the cooking process 
 ### Childhood Alchemist
 Childhood Alchemist is a soft, portable robot that invites you to explore and mix scents from a library to rediscover childhood fragrances. Each saved scent generates a unique, memory-infused story, blending aromas with personalized narratives.
 
-#### Paper prototype
-![Childhood Alchemist](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/childhoodalchemist-paperprototype.jpg)
-
-#### Storyboard
-![Childhood Alchemist - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/childhoodalchemist-storyboard.jpg)
+Paper prototype           | Storyboard
+:-------------------------:|:-------------------------:
+![Childhood Alchemist](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-05/childhoodalchemist-paperprototype.jpg)  |  ![Childhood Alchemist - Storyboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-10-24/childhoodalchemist-storyboard.jpg)
 
 ### The Artisan of Olfactive Silence
 The Artisan of Olfactive Silence is a soft robot that senses fading scents left by residents, capturing the stillness with calming light patterns. It creates a tranquil, meditative atmosphere, like art inspired by absence.
