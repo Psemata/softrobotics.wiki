@@ -73,4 +73,6 @@ Finally I tried to add perfumes to the prototypes, this worked really well : whe
 + Your storyboard showing how your prototype can be used 
 
 ## Next Steps
-The next steps are the electronic parts : find the pieces to buy and to install and program the elements to create the choreographies
+The next steps are :
+- The electronic parts : find the pieces to buy and to install and program the elements to create the choreographies
+- Create a stand for the mushrooms : to hide the electronics and to make its opening easy
