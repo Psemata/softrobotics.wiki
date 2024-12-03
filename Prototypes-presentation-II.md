@@ -1,12 +1,12 @@
-# Your Name Here
+# Bruno Alexandre Da Cruz Costa
 - Soft Robots
 - Master Media Design + O2R
 
 ## Project title 
-Think a simple, straightforward title, can also be poetic or playful but keep it short. 
+Sporeography
 
 ## Research Question / area of research
-One or two sentences, describing questions that your project evokes. For example: "What new relationships can we have with traditional altars?"
+How can we provoke and recreate memories and emotions dear to us with the help of smells (Madeleine de proust effect) ?
 
 ## Pitch
 One sentence to describe what is your concept. (~100 chars max)  For example: "My project is a sound tapestry that records and transform human conversations".
