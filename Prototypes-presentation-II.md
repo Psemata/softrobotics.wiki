@@ -3,7 +3,7 @@
 - Master Media Design + O2R
 
 ## Project title 
-Sporeography
+**Sporeography**
 
 ## Research Question / area of research
 How can we provoke and recreate memories and emotions dear to us with the help of smells (Madeleine de proust effect) ?
