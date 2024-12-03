@@ -1,17 +1,21 @@
 # Bruno Alexandre Da Cruz Costa
+
 - Soft Robots
 - Master Media Design + O2R
 
-## Project title 
+## Project title
+
 **Sporeography**
 
 ## Research Question / area of research
-How can we provoke and recreate memories and emotions dear to us with the help of smells (Madeleine de proust effect) ?
+
+How can we provoke and recreate memories and emotions dear to us with the help of smells ?
 
 ## Pitch
-One sentence to describe what is your concept. (~100 chars max)  For example: "My project is a sound tapestry that records and transform human conversations".
-+ Key visual (from your 3D renderings or your paper prototypes)
-+ Optional second visual
+
+Sporeography is an ensemble of scent-emitting mushrooms that evoke memories and emotions, transporting users through time.
+
+![Sporeography](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
 
 ## Prototyping research
 Describe in a short paragraph (~500 chars) the research that you have conducted around your prototypes. What were your intentions? What are the several forms you looked into? What were the different interactions you tried? Illustrate each method with corresponding photo, sketches, audio, movies, 3D visuals etc. You can put a lot of elements here, but please curate the most illustrative materials.
