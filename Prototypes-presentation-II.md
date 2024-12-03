@@ -64,6 +64,11 @@ Finally I tried to add perfumes to the prototypes, this worked really well : whe
 ![Paper prototypes](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
 
 ## Your key prototype
+
+
+
+![Paper prototypes](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
+
 Short paragraph (~250 chars) describing the prototype and your concept, what it does, how does it act, why does it exist etc.
 
 + One photo of the paper prototype (can be gif animation, or static)
