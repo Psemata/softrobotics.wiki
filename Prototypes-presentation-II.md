@@ -65,19 +65,12 @@ Finally I tried to add perfumes to the prototypes, this worked really well : whe
 
 ## Your key prototype
 
-
+**Sporeography** is a collection of mushrooms made from paper strips with essential scented oil on them, they open and close depending on random element (timers, temperature, movement, ...) to create a choreography of smells and memories.
 
 ![Paper prototypes](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
-
-Short paragraph (~250 chars) describing the prototype and your concept, what it does, how does it act, why does it exist etc.
-
-+ One photo of the paper prototype (can be gif animation, or static)
-+ One 3D image 
-+ (Optional) Audio
-+ (Optional) Video
 
 ## User scenario
 + Your storyboard showing how your prototype can be used 
 
 ## Next Steps
-In one sentence, describe what you will focus on next.
+The next steps are the electronic parts : find the pieces to buy and to install and program the elements to create the choreographies
