@@ -19,9 +19,25 @@ Sporeography is an ensemble of scent-emitting mushrooms that evoke memories and 
 
 ## Prototyping research
 
-![Mycellium](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-10/Mycellium.png)
+With the feedback from the last presentation, I searched these subjects more in depth :
+
+- Mushrooms
+- The other senses that could be used with the smell
+- How to approach randomness
+
+The first idea was to link the project more deeply with mushrooms and I studied how they worked. 
+
+This resulted in a prototype linked with the sense of touch : a room with mycelium with strange textures that could activate the smell emission.
+
+![Mycelium](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-10/Mycellium.png)
+
+This was a test of a 3D mushroom in rhino.
 
 ![3D Mushrooms](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-11/mushroom.png)
+
+After a reunion with Laure Krayenbühl, I explored more possibilities with paper and the idea was to recreate the strips in the mushroom's cap with paper.
+
+This resulted in a book binding ; to open the mushroom in a 360° form.
 
 ![Binding](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-12/binding.jpeg)
 
@@ -35,15 +51,17 @@ Sporeography is an ensemble of scent-emitting mushrooms that evoke memories and 
 
 ![Paper prototype 4](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-14/prototype-4-1.jpeg)
 
+After multiple prototypes done, I explored how to add decorative element in the strips, light and strings.
+
 ![Paper strips](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-20/mushroom-strips.jpeg)
 
 ![Paper strips - Mushrooms](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-21/mushroom_strip.png)
 
 ![Paper strips cardboard](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-21/mushroom_strips_cardboard.jpeg)
 
-![Paper prototypes](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
+Finally I tried to add perfumes to the prototypes, this worked really well : when the mushrooms are opening, the smells are emitted around.
 
-Describe in a short paragraph (~500 chars) the research that you have conducted around your prototypes. What were your intentions? What are the several forms you looked into? What were the different interactions you tried? Illustrate each method with corresponding photo, sketches, audio, movies, 3D visuals etc. You can put a lot of elements here, but please curate the most illustrative materials.
+![Paper prototypes](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
 
 ## Your key prototype
 Short paragraph (~250 chars) describing the prototype and your concept, what it does, how does it act, why does it exist etc.
