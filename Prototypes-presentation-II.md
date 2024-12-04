@@ -70,9 +70,11 @@ Finally I tried to add perfumes to the prototypes, this worked really well : whe
 ![Paper prototypes](https://github.com/Psemata/softrobotics/blob/main/images/2024-11-28/mushrooms-2.jpeg)
 
 ## User scenario
-+ Your storyboard showing how your prototype can be used 
+
+![User scenario](https://github.com/Psemata/softrobotics/blob/main/images/2024-12-04/sporeography_storyboard.jpg)
 
 ## Next Steps
+
 The next steps are :
 - The electronic parts : find the pieces to buy and to install and program the elements to create the choreographies
 - Create a stand for the mushrooms : to hide the electronics and to make its opening easy
