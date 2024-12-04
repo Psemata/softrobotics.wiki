@@ -71,7 +71,7 @@ Finally I tried to add perfumes to the prototypes, this worked really well : whe
 
 ## User scenario
 
-![User scenario](https://github.com/Psemata/softrobotics/blob/main/images/2024-12-04/sporeography_storyboard.jpg)
+![User scenario](https://github.com/Psemata/softrobotics/blob/main/images/2024-12-04/sporeography_storyboard_high.jpg)
 
 ## Next Steps
 
