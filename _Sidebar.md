@@ -33,3 +33,4 @@
   - [Prototypes presentation](https://github.com/Psemata/softrobotics/wiki/Prototypes-Presentation)
   - [Concept presentation](https://github.com/Psemata/softrobotics/wiki/Concept-Presentation)
   - [Prototypes presentation II](https://github.com/Psemata/softrobotics/wiki/Prototypes-presentation-II)
+  - [Test day](https://github.com/Psemata/softrobotics/wiki/Test-day)
