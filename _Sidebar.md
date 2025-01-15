@@ -37,6 +37,7 @@
   - [2025-01-08](https://github.com/Psemata/softrobotics/wiki/2025%E2%80%9001%E2%80%9008)
   - [2025-01-09](https://github.com/Psemata/softrobotics/wiki/2025%E2%80%9001%E2%80%9009)
   - [2025-01-10](https://github.com/Psemata/softrobotics/wiki/2025%E2%80%9001%E2%80%9010)
+  - [2025-01-13](https://github.com/Psemata/softrobotics/wiki/2025%E2%80%9001%E2%80%9013)
 - **[Presentations](https://github.com/Psemata/softrobotics/wiki/Presentations)**
   - [Prototypes presentation](https://github.com/Psemata/softrobotics/wiki/Prototypes-Presentation)
   - [Concept presentation](https://github.com/Psemata/softrobotics/wiki/Concept-Presentation)
